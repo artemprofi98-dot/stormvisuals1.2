@@ -1,0 +1,1 @@
+{"required":true,"package":"storm.mixin","compatibilityLevel":"JAVA_21","client":["AspectMixin","SkyMixin","ItemPhysicsMixin","CrosshairMixin","OverlayAccessor","ArmorFlagMixin","ArmorTintMixin"],"injectors":{"defaultRequire":1}}

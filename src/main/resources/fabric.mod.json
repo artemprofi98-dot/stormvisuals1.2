@@ -1,0 +1,1 @@
+{"schemaVersion": 1, "id": "stormdlc", "version": "1.0", "name": "StormVisuals", "authors": ["h9lamage", "trilew"], "environment": "client", "entrypoints": {"client": ["storm.Storm"]}, "mixins": ["stormdlc.mixins.json"], "depends": {"minecraft": "1.21.4", "fabricloader": ">=0.16.0", "fabric-api": "*"}, "icon": "assets/stormdlc/icon.png"}
